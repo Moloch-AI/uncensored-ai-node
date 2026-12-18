@@ -60,7 +60,7 @@
     "check": "npm run lint && npm run typecheck && npm run test:coverage && npm run build && npm run lint:package"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "0.18.5",
+    "@arethetypeswrong/cli": "0.18.6",
     "@biomejs/biome": "2.6.7",
     "@types/node": "20.19.43",
     "@vitest/coverage-v8": "4.1.12",
